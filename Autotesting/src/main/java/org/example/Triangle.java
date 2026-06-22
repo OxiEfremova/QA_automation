@@ -7,7 +7,7 @@ public class Triangle implements Shape {
     private String fillColor;
     private String borderColor;
 
-    public Triangle (
+    public Triangle(
             double sideA,
             double sideB,
             double sideC,
@@ -39,7 +39,7 @@ public class Triangle implements Shape {
     @Override
     public double calculateArea() {
         double halfPerimeter = (sideA + sideB + sideC) / 2.0;
-        return  Math.sqrt(halfPerimeter * (halfPerimeter - sideA) * (halfPerimeter - sideB) * (halfPerimeter - sideC));
+        return Math.sqrt(halfPerimeter * (halfPerimeter - sideA) * (halfPerimeter - sideB) * (halfPerimeter - sideC));
 
     }
 
@@ -48,7 +48,6 @@ public class Triangle implements Shape {
         return "Треугольник";
 
     }
-
 
 
 }
